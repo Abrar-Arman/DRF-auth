@@ -1,0 +1,25 @@
+# register
+
+
+# POST http://127.0.0.1:8000/api/v1/register/
+# Content-Type: application/json
+# {
+#   "username": "kuler",
+#   "password": "123456",
+#   "email": "test@example.com"
+# }
+
+# login
+
+# POST http://127.0.0.1:8000/api/v1/login/
+# Content-Type: application/json
+
+# {
+#   "password": "123456",
+#   "email": "test@example.com"
+# }
+
+# delete
+
+# DELETE http://127.0.0.1:8000/api/vi/logout/
+# Authorization:Token f00d2d6a40e67f9f9b9f353428460233ade9ce65		
