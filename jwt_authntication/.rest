@@ -1,0 +1,8 @@
+#jwt
+POST http://127.0.0.1:8000/api-auth/v1/login/
+Content-Type: application/json
+
+{
+  "password": "123456",
+  "email": "test@example.com"
+}
